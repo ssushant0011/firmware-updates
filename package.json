@@ -22,7 +22,7 @@
     "json5": "^2.2.3",
     "path-browserify": "^1.0.1",
     "semver": "^7.5.2",
-    "zod": "^3.19.1"
+    "zod": "^3.22.3"
   },
   "devDependencies": {
     "@actions/core": "^1.9.1",
@@ -41,8 +41,8 @@
     "@typescript-eslint/parser": "^5.37.0",
     "@zwave-js/firmware-integrity": "^1.0.2",
     "ava": "^4.3.3",
-    "axios": "^0.27.2",
-    "esbuild": "^0.15.7",
+    "axios": "^0.30.2",
+    "esbuild": "^0.25.0",
     "esbuild-register": "^3.3.3",
     "eslint": "^8.23.1",
     "eslint-config-prettier": "^8.5.0",
